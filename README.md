@@ -3,9 +3,9 @@ AI Sentiment Analyzer
 Python NLP application using HuggingFace Transformers.
 
 Features:
-- Text sentiment classification
-- Pretrained DistilBERT model
-- Real-time prediction output
+- Interactive text input
+- Pretrained DistilBERT sentiment model
+- Local execution using VS Code
 
 Tech Stack:
 Python
@@ -13,3 +13,4 @@ HuggingFace Transformers
 NLP
 
 Created by Sharanya
+
