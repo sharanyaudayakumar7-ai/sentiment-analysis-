@@ -1,8 +1,16 @@
 from transformers import pipeline
 
-classifier = pipeline("sentiment-analysis")
+print("Loading model...")
 
-text = "I love AI and UI design"
+classifier = pipeline(
+    "sentiment-analysis",
+    model="distilbert-base-uncased-finetuned-sst-2-english"
+)
+
+print("Model loaded!")
+
+text = input("Enter your text: ")
+
 result = classifier(text)
 
-print(result)
+print("Result:", result)
